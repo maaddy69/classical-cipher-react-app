@@ -1,0 +1,5 @@
+body { background:black; color:white; font-family:Arial; }
+.container { width:500px; margin:auto; padding-top:40px; }
+textarea,input,select { width:100%; margin:10px 0; padding:8px; }
+button { width:100%; padding:10px; background:#1e90ff; color:white; border:none; }
+.output { background:#222; padding:10px; }
